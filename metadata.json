@@ -1,0 +1,5 @@
+{
+  "name": "sistema de obra",
+  "description": "Este projeto é um sistema de controle financeiro voltado para construtoras, permitindo lançar e acompanhar despesas por etapas de obra.",
+  "requestFramePermissions": []
+}
